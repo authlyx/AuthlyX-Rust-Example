@@ -1,4 +1,4 @@
-// AuthlyX Rust SDK Version 3.0 BETA
+// AuthlyX Rust SDK Version 3.1
 #![allow(non_snake_case)]
 use base64::{engine::general_purpose::STANDARD as B64, Engine};
 use ed25519_dalek::{

@@ -1,8 +1,8 @@
 [package]
 name = "authlyx-sdk-v3"
-version = "3.0.0-beta.1"
+version = "3.1.0"
 edition = "2021"
-rust-version = "1.88"
+rust-version = "1.75"
 publish = false
 license-file = "LICENSE.txt"
 [lib]
@@ -11,7 +11,7 @@ path = "src/AuthlyX.rs"
 async-trait = "0.1"
 base64 = "0.22"
 chrono = "0.4"
-ed25519-dalek = { version = "2.2", features = ["rand_core", "pkcs8", "pem"] }
+ed25519-dalek = { version = "2.1", features = ["rand_core", "pkcs8", "pem"] }
 rand = "0.8"
 reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "stream", "json"] }
 serde = { version = "1", features = ["derive"] }

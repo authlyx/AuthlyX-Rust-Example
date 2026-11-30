@@ -7,7 +7,7 @@ Full documentation: https://docs.authlyx.dev
 ## Requirements
 
 - Windows
-- Rust 1.88 or newer
+- Rust 1.75 or newer
 
 ## Run the example
 
